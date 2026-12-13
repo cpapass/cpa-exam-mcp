@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "ai.cpapass/cpa-exam-mcp",
-  "title": "CPAPass Uniform CPA Exam MCP Server",
-  "description": "Public read-only MCP server for the Uniform CPA Exam: 2027 AICPA Blueprints, 2027 testing windows & July 1-11 blackout, 50 U.S. state + UK/International CPA requirements, and 30 original practice MCQs.",
+  "name": "io.github.cpapass/cpa-exam-mcp",
+  "title": "CPAPass Uniform CPA Exam",
+  "description": "Public read-only CPA Exam MCP: 2027 AICPA Blueprints, testing windows, 50-state/UK rules & MCQs.",
   "websiteUrl": "https://www.cpapass.ai",
   "repository": {
     "url": "https://github.com/cpapass/cpa-exam-mcp",
