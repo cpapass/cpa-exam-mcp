@@ -75,6 +75,17 @@ curl -s -X POST https://www.cpapass.ai/api/mcp \
 - CPA Exam in the UK Guide: [https://www.cpapass.ai/cpa-exam-uk](https://www.cpapass.ai/cpa-exam-uk)
 - Support: support@cpapass.ai
 
+## Free Printable CPA Formula & Quick-Reference PDFs (No Sign-Up)
+
+Download any 4-page Letter desk reference PDF directly from CPAPass:
+
+- **FAR (Core):** [CPA FAR Formula & Accounting Rules Cheat Sheet (PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-far-formula-sheet.pdf) · [FAR Section Guide](https://www.cpapass.ai/sections/far)
+- **AUD (Core):** [CPA AUD Standards, Risk & Audit Reports Quick Reference (PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-aud-quick-reference.pdf) · [AUD Section Guide](https://www.cpapass.ai/sections/aud)
+- **REG (Core):** [CPA REG Tax Rules, Basis & Business Law Quick Reference (PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-reg-tax-quick-reference.pdf) · [REG Section Guide](https://www.cpapass.ai/sections/reg)
+- **BAR (Discipline):** [CPA BAR Financial Analysis & Cost Accounting Formula Sheet (PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-bar-formula-sheet.pdf) · [BAR Section Guide](https://www.cpapass.ai/sections/bar)
+- **ISC (Discipline):** [CPA ISC SOC Reports, COSO & IT Controls Quick Reference (PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-isc-quick-reference.pdf) · [ISC Section Guide](https://www.cpapass.ai/sections/isc)
+- **TCP (Discipline):** [CPA TCP Tax Planning, Basis & Entity Quick Reference (PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-tcp-tax-planning-sheet.pdf) · [TCP Section Guide](https://www.cpapass.ai/sections/tcp)
+
 ## License
 
 MIT License — see [LICENSE](./LICENSE).
